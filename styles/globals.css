@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg: #ffffff;
+  --text: #000000;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --danger: #dc2626;
+  --safe: #16a34a;
+}
+
+html,body,#__next{
+  height:100%;
+}
+
+body{
+  background: var(--bg);
+  color: var(--text);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+/* Typography and spacing tweaks per design rules */
+html { font-size: 16px }
+h1 { font-size: 2.25rem; line-height: 1.1; margin-bottom: 0.75rem }
+h2 { font-size: 1.5rem; line-height: 1.2; margin-bottom: 0.5rem }
+p, input, textarea, button { font-size: 1rem }
+input, textarea { padding: 0.9rem }
+main { padding-top: 1.5rem; padding-bottom: 1.5rem }
+
+.container { max-width: 64rem; margin-left: auto; margin-right: auto }
+
+.glass {
+  background: #ffffff;
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.neon {
+  text-shadow: none;
+}
+
+.result-card {
+  border: 1px solid rgba(0,0,0,0.06);
+  background: #ffffff;
+}
+
+.risk-bar-bg { background: #f3f4f6; border-radius: 9999px }
+.risk-bar-fill { height: 12px; border-radius: 9999px }
+
+/* Result status badges */
+.result-status-safe { color: var(--safe); font-weight: 700 }
+.result-status-danger { color: var(--danger); font-weight: 700 }
+
+.rounded-lg { border-radius: 12px }
